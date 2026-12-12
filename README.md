@@ -1,21 +1,19 @@
 # Smart Study Planner
 
-A simple but unique Python CLI project that helps students manage tasks by deadline and urgency.
+A Python command-line study planning tool for managing academic tasks by deadline, priority and urgency.
 
 ## Features
-- Add a task with deadline and priority
-- View tasks sorted by urgency
-- Mark tasks as completed
-- Delete tasks
-- Search tasks by keyword
-- Show task statistics
-- Save data in `tasks.json`
+- Add tasks with a deadline and priority.
+- Display tasks sorted by urgency.
+- Mark tasks complete, delete tasks and search by keyword.
+- View task statistics.
 
-## How to run
+## Getting started
+
+Requires Python 3 and uses only standard-library modules.
+
 ```bash
 python main.py
 ```
 
-## File structure
-- `main.py` — main program
-- `tasks.json` — auto-created when you add your first task
+Tasks are saved locally in `tasks.json`, which is created when needed. Keep personal task data out of public commits.
